@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: api-controle-empresa
+  profiles:
+    active:
+    - test
